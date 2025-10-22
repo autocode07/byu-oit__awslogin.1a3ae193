@@ -66,8 +66,7 @@ def cli(account=None, role=None, profile='default'):
     del password
 
 
-def main():
-    fire.Fire(cli)
+# No code provided to implement
 
 
 def aws_file(file_type):
