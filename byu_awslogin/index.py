@@ -14,9 +14,9 @@ def cli(account=None, role=None, profile='default'):
     # Get the federated credentials from the user
     cached_netid = load_last_netid(aws_file('config'), profile)
     if cached_netid:
-        net_id_prompt = 'BYU Net ID [{}]: '.format(cached_netid)
-    else:
         net_id_prompt = 'BYU Net ID: '
+    else:
+        net_id_prompt = 'BYU Net ID [{}]: '.format(cached_netid)
     net_id = input(net_id_prompt) or cached_netid
     if "@byu.local" in net_id:
         print('@byu.local is not required')
